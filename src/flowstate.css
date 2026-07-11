@@ -1,0 +1,53 @@
+/* FlowState landing page — global fonts + reset.
+   Loaded only when the /flowstate route renders. */
+
+@font-face {
+  font-family: 'Anton';
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  src: url('/fonts/Anton-Regular.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Hanken Grotesk';
+  font-weight: 400 800;
+  font-style: normal;
+  font-display: swap;
+  src: url('/fonts/HankenGrotesk.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Plex Mono';
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+  src: url('/fonts/PlexMono-500.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Plex Mono';
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+  src: url('/fonts/PlexMono-600.woff2') format('woff2');
+}
+
+:root {
+  --ink: #0b0f0c;
+  --ink-2: #0e1410;
+  --surface: #131a15;
+  --surface-2: #172017;
+  --line: #263029;
+  --line-soft: #1c241e;
+  --paper: #eaf0ea;
+  --muted: #8a968c;
+  --muted-dim: #5f6a62;
+  --volt: #ccff33;
+  --volt-deep: #a9d820;
+  --volt-glow: rgba(204, 255, 51, 0.16);
+}
+
+html.flowstate-active,
+html.flowstate-active body {
+  margin: 0;
+  padding: 0;
+  background: var(--ink);
+}
